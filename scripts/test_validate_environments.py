@@ -5,6 +5,8 @@ sys.path.insert(0, os.path.dirname(__file__))
 from validate_environments import validate, REQUIRED_KEYS
 
 
+import utils.transport
+import utils.session
 def test_valid_config():
     data = {
         "testnet": {
